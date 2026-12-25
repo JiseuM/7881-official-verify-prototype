@@ -1486,6 +1486,75 @@ body.modal-open { overflow: hidden; }
   .floatbar { display: none; }
 }
 
+/* ============ PC / H5 原型切换 ============ */
+.device-bar {
+  position: fixed;
+  left: 16px;
+  bottom: 24px;
+  z-index: 70;
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .12);
+}
+
+.device-btn {
+  height: 30px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 15px;
+  background: none;
+  font-size: 13px;
+  color: #666666;
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease;
+}
+
+.device-btn.is-active { background: var(--brand); color: #ffffff; font-weight: 700; }
+
+.h5-stage { display: none; }
+
+body.is-h5 { min-width: 0; background: #e9ecf1; }
+
+body.is-h5 #siteHead,
+body.is-h5 .stage,
+body.is-h5 .floatbar,
+body.is-h5 .modal-root { display: none; }
+
+body.is-h5 .h5-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  min-height: 100vh;
+  padding: 32px 16px;
+}
+
+.h5-side { max-width: 300px; }
+.h5-side h2 { margin: 0 0 8px; font-size: 22px; line-height: 30px; }
+.h5-side p { margin: 0; font-size: 14px; line-height: 22px; color: #666666; }
+.h5-open { display: inline-block; margin-top: 14px; color: var(--brand); font-size: 14px; text-decoration: none; }
+
+.phone {
+  flex: none;
+  width: 414px;
+  height: 868px;
+  padding: 12px;
+  border-radius: 48px;
+  background: #1f1f1f;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .28);
+}
+
+.phone iframe {
+  display: block;
+  width: 390px;
+  height: 844px;
+  border: 0;
+  border-radius: 36px;
+  background: #ffffff;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: .001ms !important;

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>和平精英 - 账号详情（H5）· 7881</title>
+  <link rel="stylesheet" href="h5.css" />
+</head>
+<body>
+  <!-- 固定顶栏：返回 / 浏览动态 / 浏览足迹 -->
+  <header class="topbar" id="topbar"></header>
+
+  <main class="page">
+    <!-- 价格卡 / 账号优势 / 卖家说 -->
+    <div id="headerCards"></div>
+
+    <!-- 主卡：一级页签（吸顶锚点目录）+ 五个一级区块 -->
+    <section class="main-card">
+      <nav class="pagetabs" id="pageTabs" aria-label="商品页签"></nav>
+      <div class="panels" id="panel" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- 底部操作栏：收藏 / 议价 / 咨询 / 立即购买 -->
+  <footer class="buybar" id="buybar"></footer>
+
+  <!-- 独立打开时的返回入口（嵌入 PC 原型手机框时隐藏） -->
+  <a class="back-pc" href="index.html">在 PC 原型中查看</a>
+
+  <!-- 道具详情（底部弹层） -->
+  <div class="sheet-root" id="modalRoot" hidden></div>
+
+  <script src="mock.js"></script>
+  <script src="mock-h5.js"></script>
+  <script src="api.js"></script>
+  <script src="h5.js"></script>
+</body>
+</html>

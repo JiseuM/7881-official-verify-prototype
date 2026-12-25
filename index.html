@@ -27,6 +27,22 @@
   <!-- 道具详情弹窗 -->
   <div class="modal-root" id="modalRoot" hidden></div>
 
+  <!-- PC / H5 原型切换 -->
+  <div class="device-bar" role="group" aria-label="切换原型端">
+    <button type="button" class="device-btn is-active" data-device="pc" aria-pressed="true">PC 端</button>
+    <button type="button" class="device-btn" data-device="h5" aria-pressed="false">H5 端</button>
+  </div>
+
+  <!-- H5 端：手机框内加载 h5.html -->
+  <section class="h5-stage" aria-label="H5 端原型">
+    <div class="h5-side">
+      <h2>H5 端原型</h2>
+      <p>手机视口 390 × 844，页面独立运行于 h5.html。官方验号模块与 PC 端采用同一套锚点目录与多级吸顶规则，可在手机框内滚动查看。</p>
+      <a class="h5-open" href="h5.html" target="_blank" rel="noopener">新窗口打开 H5 原型</a>
+    </div>
+    <div class="phone"><iframe id="h5Frame" title="H5 端原型"></iframe></div>
+  </section>
+
   <script src="mock.js"></script>
   <script src="api.js"></script>
   <script src="app.js"></script>

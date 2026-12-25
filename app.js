@@ -761,6 +761,11 @@
 
   /* ---------- 事件 ---------- */
   document.addEventListener('click', function (e) {
+    var devBtn = e.target.closest('[data-device]');
+    if (devBtn) {
+      setDevice(devBtn.getAttribute('data-device'));
+      return;
+    }
     var topBtn = e.target.closest('[data-top-tab]');
     if (topBtn) {
       var key = topBtn.getAttribute('data-top-tab');
@@ -836,6 +841,20 @@
 
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+
+  /* ---------- PC / H5 原型切换（H5 在手机框内以 iframe 加载 h5.html） ---------- */
+  function setDevice(mode) {
+    var isH5 = mode === 'h5';
+    document.body.classList.toggle('is-h5', isH5);
+    queryAll('[data-device]').forEach(function (b) {
+      var on = b.getAttribute('data-device') === mode;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    var frame = document.getElementById('h5Frame');
+    if (isH5 && frame && !frame.getAttribute('src')) frame.setAttribute('src', 'h5.html');
+    window.scrollTo(0, 0);
+  }
 
   /* ---------- 启动 ---------- */
   async function load() {

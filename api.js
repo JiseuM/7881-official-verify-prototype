@@ -42,5 +42,34 @@
     };
   }
 
-  global.Api = { fetchGoodsDetail: fetchGoodsDetail };
+  /**
+   * 拉取 H5 端商品详情页数据（页签与头部按线上 H5 页面，验号分类层级与 PC 一致）
+   * @param {string} goodsId 商品 ID
+   */
+  async function fetchH5Detail(goodsId) {
+    await delay(260);
+    // TODO: replace with real API —
+    // return fetch('/api/goods/{goodsId}/detail?client=h5').then(function (r) { return r.json(); });
+    return {
+      code: 0,
+      data: {
+        goodsId: goodsId,
+        topbar: H5DB.topbar,
+        product: H5DB.product,
+        advantages: H5DB.advantages,
+        seller: H5DB.seller,
+        header: H5DB.header,
+        topTabs: H5DB.topTabs,
+        attrTabs: H5DB.attrTabs,
+        shotsTitle: H5DB.shotsTitle,
+        shotsNote: H5DB.shotsNote,
+        infoTitle: H5DB.infoTitle,
+        goodsInfo: H5DB.goodsInfo,
+        group: H5DB.group,
+        similar: H5DB.similar
+      }
+    };
+  }
+
+  global.Api = { fetchGoodsDetail: fetchGoodsDetail, fetchH5Detail: fetchH5Detail };
 })(window);
