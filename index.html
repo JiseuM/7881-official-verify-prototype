@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>和平精英 - 账号详情 · 7881</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 站点栏 / 搜索头 / 面包屑 -->
+  <div id="siteHead"></div>
+
+  <main class="stage">
+    <!-- 商品主卡 / 账号优势 / 商品标题 -->
+    <div id="productArea"></div>
+
+    <!-- 一级页签（吸顶锚点目录）：官方验号 / 商品详情 / 交易流程 / 交流群 / 相似账号 -->
+    <nav class="pagetabs" id="pageTabs" aria-label="商品页签"></nav>
+
+    <!-- 一级区块：由 app.js 按状态渲染 -->
+    <div class="panels" id="panel" aria-live="polite"></div>
+  </main>
+
+  <!-- 右侧悬浮工具条 -->
+  <aside class="floatbar" id="floatBar" aria-label="快捷服务"></aside>
+
+  <!-- 道具详情弹窗 -->
+  <div class="modal-root" id="modalRoot" hidden></div>
+
+  <script src="mock.js"></script>
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
