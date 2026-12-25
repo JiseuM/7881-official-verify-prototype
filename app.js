@@ -359,7 +359,9 @@
     var shots = info.shots.map(function (s) {
       return '<img src="' + esc(s.src) + '" alt="' + esc(s.alt) + '" draggable="false" />';
     }).join('');
+    var goodsTab = report.topTabs.filter(function (t) { return t.key === 'goods'; })[0];
     return '<div class="page-block goods-panel" id="block-goods" data-top-block="goods">' +
+      '<header class="sp-head"><h2 class="sp-title">' + esc(goodsTab ? goodsTab.label : '商品详情') + '</h2></header>' +
       '<div class="gd-table">' +
         '<div class="gd-row"><div class="gd-label">' + esc(info.baseLabel) + '</div><div class="gd-value"><div class="gd-grid">' + cells.join('') + '</div></div></div>' +
         rows +

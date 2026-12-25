@@ -968,6 +968,8 @@ img { -webkit-user-drag: none; }
   background: #ffffff;
 }
 
+.goods-panel .sp-head { margin-bottom: 20px; }
+
 .gd-table {
   padding-bottom: 30px;
   border: 1px solid #f1f1f1;
