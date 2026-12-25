@@ -29,7 +29,6 @@
   var ICON_FLAME = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>';
   var ICON_STAR = svg('<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>');
   var ICON_PRICE = svg('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="m9 6 3 4 3-4"/><path d="M12 10v5"/><path d="M9.5 12.5h5"/>');
-  var ICON_MEGA = svg('<path d="m3 11 18-6v14L3 13z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>');
   var ICON_BUNNY = svg('<ellipse cx="9" cy="6.5" rx="2" ry="4" transform="rotate(-15 9 6.5)"/><ellipse cx="15" cy="6.5" rx="2" ry="4" transform="rotate(15 15 6.5)"/><circle cx="12" cy="15" r="5"/><path d="M10.5 15h.01M13.5 15h.01"/>');
   var ICON_ALERT = svg('<circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/>');
 
@@ -182,7 +181,6 @@
     var h = data.header;
     return '<div class="page-block" id="block-verify" data-top-block="verify">' +
       '<div class="verify-head">' +
-        '<div class="notice"><span class="notice-mascot" aria-hidden="true">' + ICON_MEGA + '</span><b>' + esc(h.notice) + '</b></div>' +
         '<div class="verify-note">' + esc(h.note) + '</div>' +
       '</div>' +
       '<div class="attr-sticky" id="attrSticky"><div class="attr-tabs" id="attrTabs">' +
